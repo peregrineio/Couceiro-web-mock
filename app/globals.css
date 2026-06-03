@@ -1,26 +1,298 @@
 @import "tailwindcss";
 
+@theme {
+  --color-navy: #0D1B3E;
+  --color-navy-section: #162447;
+  --color-navy-dark: #1A1A2E;
+
+  --color-gold: #B8956A;
+  --color-gold-light: #D4B896;
+  --color-gold-dark: #9A7A55;
+
+  --color-cream: #F5F0E8;
+  --color-cream-dark: #E8E0D0;
+
+  --color-text-navy: #0D1B3E;
+  --color-text-gray: #4A5568;
+  --color-text-cream: #F5F0E8;
+  --color-text-muted: #8B95A5;
+
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  --font-display: var(--font-playfair), "Playfair Display", serif;
+  --font-body: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Casa — kept so any historical references resolve */
+  --color-bone: #F8F4ED;
+  --color-bone-soft: #FDFAF4;
+  --color-shell: #F2EBDE;
+  --color-walnut: #2A1F1A;
+  --color-walnut-soft: #4A3A30;
+  --color-walnut-mute: #807066;
+  --color-clay: #5C4634;
+  --color-peach: #E89B7B;
+  --color-peach-warm: #F2B79A;
+  --color-peach-deep: #C97A5B;
+  --color-sage: #8FA98D;
+  --color-sage-deep: #5A7256;
+  --color-sage-soft: #DCE5DA;
+  --color-sky: #BDD3DC;
+  --color-line: rgba(42, 31, 26, 0.08);
+  --color-line-strong: rgba(42, 31, 26, 0.14);
+
+  --font-fraunces: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-jakarta: var(--font-jakarta), system-ui, "Segoe UI", sans-serif;
+
+  /* Barragán — homepage-only. Each color is a "wall." */
+  --color-vermillion: #D2492C;
+  --color-vermillion-dark: #B83A1F;
+  --color-vermillion-light: #E0664A;
+  --color-ochre: #D9A857;
+  --color-ochre-dark: #B58736;
+  --color-cobalt: #2C5B8C;
+  --color-cobalt-dark: #1F4670;
+  --color-terracotta-pink: #D27B6B;
+  --color-terracotta-pink-dark: #B25B4D;
+  --color-terra: #7D3429;
+  --color-moss: #74774E;
+  --color-ivory: #F3EAD5;
+  --color-ivory-soft: #FBF6E9;
+  --color-chalk: #F8F5EE;
+  --color-coal: #161312;
+  --color-coal-soft: #2A2421;
+
+  --font-bricolage: var(--font-bricolage), Inter, system-ui, sans-serif;
+
+  /* Sobremesa — homepage-only cinematic editorial palette */
+  --color-fcream: #F6F1E8;
+  --color-fpaper: #FBF7EE;
+  --color-coffee: #1F1714;
+  --color-coffee-soft: #4A3A30;
+  --color-coffee-mute: #807066;
+  --color-sky: #0F1F6B;
+  --color-sky-deep: #0A1450;
+  --color-sky-light: #A9B2D8;
+  --color-olive: #5A6A4E;
+  --color-olive-soft: #DDE0D2;
+  --color-rule: rgba(31, 23, 20, 0.10);
+  --color-rule-strong: rgba(31, 23, 20, 0.18);
+
+  --font-hanken: var(--font-hanken), -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F5F0E8;
+  --foreground: #0D1B3E;
+
+  --shadow-casa-1: 0 1px 2px rgba(42,31,26,0.04), 0 4px 12px -4px rgba(92,70,52,0.10);
+  --shadow-casa-2: 0 1px 2px rgba(42,31,26,0.06), 0 14px 36px -16px rgba(92,70,52,0.18);
+  --shadow-casa-3: 0 1px 2px rgba(42,31,26,0.08), 0 32px 64px -24px rgba(92,70,52,0.22);
+  --shadow-peach: 0 14px 28px -14px rgba(232,155,123,0.55);
+  --ease-casa: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-wall: 0 1px 0 rgba(22,19,18,0.04), inset 0 1px 0 rgba(255,255,255,0.08);
+  --shadow-slab: 0 1px 0 rgba(22,19,18,0.06), 0 16px 32px -16px rgba(22,19,18,0.45);
+
+  --shadow-photo: 0 1px 0 rgba(31,23,20,0.04), 0 22px 44px -24px rgba(31,23,20,0.18);
+  --shadow-sky: 0 14px 28px -14px rgba(15,31,107,0.55);
+  --ease-film: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #B8956A;
+  color: #0D1B3E;
+}
+
+*:focus-visible {
+  outline: 2px solid #B8956A;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+[id] {
+  scroll-margin-top: 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────
+   Casa — kept available but homepage no longer uses it.
+   ───────────────────────────────────────────────────────────────── */
+
+.casa-scope {
+  font-family: var(--font-jakarta);
+  color: var(--color-walnut);
+  background-color: var(--color-bone);
+}
+
+/* ─────────────────────────────────────────────────────────────────
+   Barragán — homepage-scoped theme. Activated by `.barragan-scope`
+   wrapper. Never leaks into other routes.
+   ───────────────────────────────────────────────────────────────── */
+
+.barragan-scope {
+  font-family: var(--font-bricolage);
+  color: var(--color-coal);
+  background-color: var(--color-chalk);
+  font-feature-settings: "ss01" 1, "tnum" 1;
+}
+
+.barragan-scope h1,
+.barragan-scope h2,
+.barragan-scope h3,
+.barragan-scope h4 {
+  font-family: var(--font-bricolage);
+  font-variation-settings: "opsz" 96, "wdth" 100;
+  letter-spacing: -0.028em;
+  line-height: 0.92;
+  color: inherit;
+}
+
+.barragan-scope ::selection {
+  background-color: var(--color-coal);
+  color: var(--color-ivory);
+}
+
+.barragan-scope a:focus-visible,
+.barragan-scope button:focus-visible {
+  outline: 3px solid var(--color-coal);
+  outline-offset: 4px;
+  border-radius: 0;
+}
+
+.barragan-scope .wall {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.barragan-scope .wall::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.barragan-scope .limewash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='lw'><feTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0'/></filter><rect width='100%25' height='100%25' filter='url(%23lw)'/></svg>");
+  mix-blend-mode: overlay;
+  opacity: 0.6;
+}
+
+/* ─────────────────────────────────────────────────────────────────
+   Sobremesa — cinematic editorial. Activated by `.sobremesa-scope`
+   wrapper. Never leaks into other routes.
+   ───────────────────────────────────────────────────────────────── */
+
+.sobremesa-scope {
+  font-family: var(--font-hanken);
+  color: var(--color-coffee);
+  background-color: var(--color-fcream);
+  font-feature-settings: "ss01" 1, "tnum" 1;
+
+  /* Redefine the OLD theme tokens to Sobremesa equivalents so that every
+     existing Tailwind utility (bg-cream, text-navy, text-gold, bg-gold,
+     font-display, font-body, etc.) automatically renders with Sobremesa
+     colors when used inside this scope. No per-page edits required. */
+  --color-cream: #F6F1E8;
+  --color-cream-dark: #FBF7EE;
+  /* Dark feature sections use a deep slate ink that pairs cleanly with the
+     royal-navy brand color — coffee-brown clashed with royal blue. */
+  --color-navy: #13151D;
+  --color-navy-section: #13151D;
+  --color-navy-dark: #0E1018;
+  --color-gold: #0F1F6B;
+  --color-gold-light: #A9B2D8;
+  --color-gold-dark: #0A1450;
+  /* Body text on cream stays warm coffee — reads as human ink-on-paper. */
+  --color-text-navy: #1F1714;
+  --color-text-gray: #4A3A30;
+  --color-text-cream: #F6F1E8;
+  --color-text-muted: #807066;
+  --font-display: var(--font-hanken), -apple-system, system-ui, sans-serif;
+  --font-body: var(--font-hanken), -apple-system, system-ui, sans-serif;
+}
+
+.sobremesa-scope h1,
+.sobremesa-scope h2,
+.sobremesa-scope h3,
+.sobremesa-scope h4 {
+  font-family: var(--font-hanken);
+  color: inherit;
+  letter-spacing: -0.020em;
+  line-height: 1;
+}
+
+.sobremesa-scope ::selection {
+  background-color: var(--color-sky);
+  color: var(--color-fcream);
+}
+
+.sobremesa-scope a:focus-visible,
+.sobremesa-scope button:focus-visible {
+  outline: 2px solid var(--color-sky);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Editorial drop cap — used once in Chapter 02 (Abogados Licenciados ES). */
+.sobremesa-scope .drop-cap::first-letter {
+  font-family: var(--font-hanken);
+  font-size: clamp(4.5rem, 9vw, 7.5rem);
+  font-weight: 500;
+  line-height: 0.78;
+  float: left;
+  margin: 0.06em 0.14em -0.06em -0.04em;
+  color: var(--color-sky);
+}
+
+/* Filmgrain texture for photographic depth */
+.sobremesa-scope .filmgrain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.09  0 0 0 0 0.08  0 0 0 0.040 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>");
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  z-index: 0;
 }

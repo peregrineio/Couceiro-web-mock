@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "practice": "Practice Areas",
+    "attorneys": "Attorneys",
+    "about": "About",
+    "offices": "Offices",
+    "fraud": "Fraud Prevention",
+    "contact": "Contact",
+    "blog": "Blog",
+    "consultation": "Free Consultation",
+    "languageToggle": "Español"
+  },
+  "footer": {
+    "tagline": "Immigration counsel built on candor, preparation, and presence.",
+    "advertising": "Attorney Advertising | Responsible Attorney: Marco Pacheco | Principal Office: Brownsville, TX",
+    "licensed": "Abogados Licenciados — Licensed Attorneys",
+    "rights": "© 2026 Pacheco Couceiro Law Firm. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "fraudLink": "Immigration Fraud Prevention",
+    "navHeading": "Navigate",
+    "officesHeading": "Offices",
+    "contactHeading": "Contact"
+  },
+  "cookie": {
+    "title": "We value your privacy",
+    "body": "We use cookies to analyze site usage and improve your experience. We respect Global Privacy Control (GPC) signals.",
+    "accept": "Accept All",
+    "manage": "Manage Preferences",
+    "reject": "Reject All"
+  },
+  "form": {
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "How can we help?",
+    "tcpa": "I agree to receive calls, texts, and emails from Pacheco Couceiro Law Firm. Message and data rates may apply. Consent is not a condition of services.",
+    "disclaimer": "Submitting this form does not create an attorney-client relationship.",
+    "submit": "Request Consultation",
+    "submitting": "Sending…",
+    "success": "Thank you. A team member will reach out within one business day.",
+    "errorRequired": "This field is required."
+  },
+  "cta": {
+    "callNow": "Call (956) 541-4141",
+    "scheduleConsult": "Schedule Free Consultation",
+    "whatsapp": "Chat on WhatsApp",
+    "learnMore": "Learn more"
+  },
+  "labels": {
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Hours",
+    "languages": "Languages"
+  }
+}

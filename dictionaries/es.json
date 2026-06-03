@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "practice": "Áreas de Práctica",
+    "attorneys": "Abogados",
+    "about": "Nosotros",
+    "offices": "Oficinas",
+    "fraud": "Prevención de Fraude",
+    "contact": "Contacto",
+    "blog": "Blog",
+    "consultation": "Consulta Gratis",
+    "languageToggle": "English"
+  },
+  "footer": {
+    "tagline": "Asesoría migratoria con franqueza, preparación y presencia.",
+    "advertising": "Publicidad Legal | Abogado Responsable: Marco Pacheco | Oficina Principal: Brownsville, TX",
+    "licensed": "Abogados Licenciados — Licensed Attorneys",
+    "rights": "© 2026 Pacheco Couceiro Law Firm. Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "fraudLink": "Prevención de Fraude Migratorio",
+    "navHeading": "Navegación",
+    "officesHeading": "Oficinas",
+    "contactHeading": "Contacto"
+  },
+  "cookie": {
+    "title": "Valoramos su privacidad",
+    "body": "Usamos cookies para analizar el uso del sitio y mejorar su experiencia. Respetamos las señales de Control Global de Privacidad (GPC).",
+    "accept": "Aceptar Todo",
+    "manage": "Administrar Preferencias",
+    "reject": "Rechazar Todo"
+  },
+  "form": {
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "phone": "Teléfono",
+    "message": "¿Cómo podemos ayudarle?",
+    "tcpa": "Acepto recibir llamadas, mensajes de texto y correos electrónicos de Pacheco Couceiro Law Firm. Pueden aplicar tarifas de mensajes y datos. El consentimiento no es condición de servicio.",
+    "disclaimer": "El envío de este formulario no crea una relación abogado-cliente.",
+    "submit": "Solicitar Consulta",
+    "submitting": "Enviando…",
+    "success": "Gracias. Un miembro de nuestro equipo se comunicará en un día hábil.",
+    "errorRequired": "Este campo es obligatorio."
+  },
+  "cta": {
+    "callNow": "Llamar (956) 541-4141",
+    "scheduleConsult": "Agende su Consulta Gratis",
+    "whatsapp": "Chatear por WhatsApp",
+    "learnMore": "Conozca más"
+  },
+  "labels": {
+    "phone": "Teléfono",
+    "email": "Correo",
+    "address": "Dirección",
+    "hours": "Horario",
+    "languages": "Idiomas"
+  }
+}
